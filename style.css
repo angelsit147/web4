@@ -1,0 +1,208 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #444;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: #555;
+    font-weight: 300;
+}
+
+a {
+    text-decoration: none;
+    color: #555;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 3rem;
+    background-color: #ffffff;
+}
+
+.logo {
+    font-size: 1.75rem;
+    font-weight: bold;
+    color: #777;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo-icon {
+    height: 42px;
+    margin-left: 5px;
+}
+
+.nav-desktop ul {
+    display: flex;
+}
+
+.nav-desktop li {
+    margin-left: 1.5rem;
+}
+
+.nav-desktop a {
+    font-size: 1.3rem;
+}
+
+.nav-desktop a:link {
+    color: #c80000;
+}
+
+.nav-desktop a:visited {
+    color: #aaa;
+}
+
+.nav-mobile-icon {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #555;
+}
+
+.content-section {
+    text-align: center;
+    padding: 3rem 1rem;
+    overflow-x: hidden;
+}
+
+.content-section h1 {
+    font-size: 2.8rem;
+    color: #aaa;
+    font-weight: 400;
+    margin-bottom: 1rem;
+}
+
+.wave-icon svg {
+    width: 100px;
+    height: 32px;
+    margin-bottom: 2rem;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 2rem auto;
+    position: relative;
+    z-index: 2;
+}
+
+.card {
+    background: #ffffff;
+    padding: 1.5rem;
+    border-radius: 5px;
+    box-shadow: 5px 10px 15px 
+    rgba(0, 0, 0, 0.15);
+    text-align: left;
+    flex-basis: 300px;
+    flex-grow: 1;
+}
+
+.card h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    font-size: 1rem;
+    color: #777;
+}
+
+.image-container {
+    width: 350px;
+    height: 350px;
+    margin: -70px auto 0;
+    border-radius: 50%;
+    background-color: #f0f0f0;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+}
+
+footer {
+    background-color: #444;
+    color: #ccc;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 50px;
+    position: relative;
+    z-index: 2;
+}
+
+footer p {
+    font-size: 0.9rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 1.5rem;
+    }
+    
+    .nav-desktop {
+        display: none;
+    }
+
+    .nav-mobile-icon {
+        display: block;
+    }
+
+    .content-section h1 {
+        font-size: 2rem;
+    }
+    .cards-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+    }
+
+    .card {
+        width: 90%;
+        max-width: 400px;
+        flex-basis: auto;
+    }
+
+    .image-container {
+        width: 250px;
+        height: 250px;
+        margin-top: 50px;
+    }
+
+    footer {
+        margin-top: 10px;
+    }
+}
